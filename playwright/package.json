@@ -1,0 +1,17 @@
+{
+  "name": "swaglabs-smoke-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "COMP1307 - Buổi 10: bộ smoke test tự động Swag Labs (Playwright + TypeScript, Page Object Model)",
+  "scripts": {
+    "test": "playwright test",
+    "test:problem": "SAUCE_USER=problem_user playwright test",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
